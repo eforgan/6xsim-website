@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="6XSIM - Centro de Entrenamiento para Pilotos de Helicópteros con Simuladores de Última Generación en Don Torcuato, Buenos Aires, Argentina">
+    <meta name="keywords"
+        content="simulador helicóptero, entrenamiento pilotos, flight simulator, Don Torcuato, Argentina, helicópteros, aviación">
+    <meta name="author" content="6XSIM">
+    <title>6XSIM | Centro de Entrenamiento de Pilotos de Helicópteros</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="img/6xsimcuadradorecortado.svg">
+    <link rel="apple-touch-icon" href="img/6xsimcuadradorecortado.svg">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800;900&family=Montserrat:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <!-- Top Bar -->
+        <div class="header-top">
+            <div class="container d-flex justify-content-between align-items-center flex-wrap">
+                <div class="contact-info">
+                    <a href="tel:+541137781137">
+                        <i class="bi bi-telephone-fill"></i>
+                        +54 11 3778-1137
+                    </a>
+                    <a href="mailto:info@6xsim.com">
+                        <i class="bi bi-envelope-fill"></i>
+                        info@6xsim.com
+                    </a>
+                </div>
+                <div class="location-info d-none d-md-block">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Castelar 3199, B1611 Don Torcuato, Buenos Aires, Argentina
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation -->
+        <div class="header-main">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg">
+                    <a class="logo" href="index.html">
+                        <img src="img/6xsimcuadradorecortado.svg" alt="6XSIM Logo" class="logo-icon"
+                            style="width: 60px; height: 60px;">
+                        <div>
+                            <div class="logo-text">6X<span>SIM</span></div>
+                            <div class="logo-subtitle">HELICOPTER TRAINING CENTER</div>
+                        </div>
+                    </a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">Nosotros</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="courses.html">Cursos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="simulators.html">Simuladores</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contacto</a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-video-bg">
+            <!-- Nota: El video es opcional, si no existe muestra el fondo de CSS -->
+            <video autoplay muted loop playsinline id="heroVideo">
+                <source src="img/hero-video.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
+            <span class="hero-badge">
+                <i class="bi bi-star-fill"></i>
+                Tecnología de Última Generación
+            </span>
+            <h1>
+                Entrenamiento de <span class="text-accent">Pilotos de Helicópteros</span>
+            </h1>
+            <p>
+                Centro especializado en simulación de vuelo con tecnología de punta.
+                Formamos a los mejores pilotos de Argentina con los más altos estándares de seguridad y profesionalismo.
+            </p>
+            <div class="hero-buttons">
+                <a href="courses.html" class="btn btn-cta">
+                    <i class="bi bi-play-circle"></i>
+                    Conocer Programas
+                </a>
+                <a href="contact.html" class="btn btn-outline-light">
+                    <i class="bi bi-calendar-check"></i>
+                    Agendar Visita
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#features" class="scroll-indicator">
+                <i class="bi bi-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="bi bi-gem"></i>
+                    ¿Por qué elegirnos?
+                </span>
+                <h2 class="section-title">Excelencia en Entrenamiento</h2>
+                <p class="section-subtitle">
+                    Combinamos tecnología avanzada, instructores certificados y programas personalizados
+                    para ofrecer la mejor experiencia de entrenamiento en helicópteros.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-pc-display"></i>
+                        </div>
+                        <h3>Simuladores FTD</h3>
+                        <p>
+                            Flight Training Devices de última generación con certificación EASA y FAA
+                            para entrenamiento tipo específico.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+                        <h3>Instructores Certificados</h3>
+                        <p>
+                            Equipo de instructores con amplia experiencia operativa y certificaciones
+                            internacionales vigentes.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h3>Máxima Seguridad</h3>
+                        <p>
+                            Entrenamiento en entorno controlado sin riesgos. Practica emergencias
+                            y procedimientos críticos de forma segura.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-clock-history"></i>
+                        </div>
+                        <h3>Horarios Flexibles</h3>
+                        <p>
+                            Agenda personalizada adaptada a tus necesidades. Disponibilidad
+                            de turnos mañana, tarde y noche.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="section about-preview">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 text-center">
+                    <div class="about-image">
+                        <img src="img/aw109-main.png" alt="Agusta AW109 - 6XSIM" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <span class="section-badge">
+                            <i class="bi bi-building"></i>
+                            Sobre 6XSIM
+                        </span>
+                        <h2>Líderes en Simulación de Vuelo en Argentina</h2>
+                        <p>
+                            Ubicados en Don Torcuato, Buenos Aires, 6XSIM es el primer centro de
+                            entrenamiento especializado en helicópteros con tecnología de simulación
+                            de última generación en la región.
+                        </p>
+                        <p>
+                            Nuestra misión es formar pilotos altamente capacitados mediante programas
+                            de entrenamiento que combinan la teoría más actualizada con la práctica
+                            en simuladores certificados.
+                        </p>
+                        <ul class="about-list">
+                            <li>
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Certificación EASA y FAA</span>
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Más de 5000 horas de simulación anuales</span>
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Convenios con operadores aéreos</span>
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Ubicación estratégica en AMBA</span>
+                            </li>
+                        </ul>
+                        <a href="about.html" class="btn btn-service mt-3">
+                            Conocer Más <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Path Section (Timeline) -->
+    <section class="section career-path">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="bi bi-compass"></i>
+                    Tu Camino
+                </span>
+                <h2 class="section-title">Carrera de Piloto</h2>
+                <p class="section-subtitle">
+                    Trazamos tu hoja de ruta desde el primer vuelo hasta el mando de aeronaves complejas.
+                </p>
+            </div>
+
+            <div class="career-timeline">
+                <div class="timeline-container">
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h3>Entrenamiento Inicial</h3>
+                            <p>Domina los fundamentos del vuelo y obtén tu licencia PPH.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h3>Vuelo de Montaña / Nocturno</h3>
+                            <p>Habs especializadas para operar en entornos críticos.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h3>Certificación en R44/R66</h3>
+                            <p>Transición a aeronaves de turbina y alto rendimiento.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h3>Capitán de Agusta AW109</h3>
+                            <p>Máximo nivel de competencia en transporte corporativo multimotor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Portal / Logbook Preview -->
+    <section class="section digital-ecosystem bg-dark-deep">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <div class="section-header text-start mb-4">
+                        <span class="section-badge">
+                            <i class="bi bi-cpu"></i>
+                            Ecosistema Digital
+                        </span>
+                        <h2 class="section-title text-white">Logbook Digital 6XSIM</h2>
+                        <p class="section-subtitle ms-0">
+                            Gestiona tus horas de vuelo, observa tu progreso en tiempo real y recibe
+                            feedback instantáneo de tus instructores a través de nuestra plataforma exclusiva.
+                        </p>
+                    </div>
+                    <ul class="about-list">
+                        <li><i class="bi bi-clock-history"></i><span>Registro automático de horas</span></li>
+                        <li><i class="bi bi-bar-chart-line"></i><span>Análisis de telemetría de vuelo</span></li>
+                        <li><i class="bi bi-cloud-check"></i><span>Certificados digitales inmediatos</span></li>
+                    </ul>
+                </div>
+                <div class="col-lg-7">
+                    <div class="logbook-preview">
+                        <div class="logbook-header">
+                            <div class="student-info">
+                                <div class="student-avatar">JD</div>
+                                <div class="student-meta">
+                                    <h4 class="text-white">Juan Doppler</h4>
+                                    <span>Alumno Avanzado - AW109 Kurs</span>
+                                </div>
+                            </div>
+                            <div class="logbook-badge">
+                                <span class="badge bg-success">ACTIVO</span>
+                            </div>
+                        </div>
+                        <div class="log-stats">
+                            <div class="log-stat-card">
+                                <span class="value">124</span>
+                                <span class="label">Horas Totales</span>
+                            </div>
+                            <div class="log-stat-card">
+                                <span class="value">12</span>
+                                <span class="label">Misiones Rest.</span>
+                            </div>
+                            <div class="log-stat-card">
+                                <span class="value">8.5</span>
+                                <span class="label">Score Gral.</span>
+                            </div>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-label">
+                                <span class="text-white">Vuelo Instrumental</span>
+                                <span class="text-accent">85%</span>
+                            </div>
+                            <div class="tech-progress">
+                                <div class="tech-progress-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-label">
+                                <span class="text-white">Procedimientos de Emergencia</span>
+                                <span class="text-accent">92%</span>
+                            </div>
+                            <div class="tech-progress">
+                                <div class="tech-progress-bar" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section class="section services-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="bi bi-mortarboard"></i>
+                    Nuestros Cursos
+                </span>
+                <h2 class="section-title">Programas de Entrenamiento</h2>
+                <p class="section-subtitle">
+                    Ofrecemos una amplia gama de programas diseñados para cubrir todas las etapas
+                    de la carrera de un piloto de helicóptero.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-image" style="background-image: url('img/r44-sim.png');"></div>
+                        <div class="service-content">
+                            <h3>Entrenamiento Inicial (R44)</h3>
+                            <p>
+                                Programa especializado en Robinson R44. Incluye fundamentos de vuelo
+                                con tecnología Varjo XR4 para una inmersión total.
+                            </p>
+                            <ul class="service-features">
+                                <li><i class="bi bi-check-circle-fill"></i> 40 horas de simulador</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Teoría integrada</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Evaluaciones progresivas</li>
+                            </ul>
+                            <a href="courses.html" class="btn btn-service">Ver Curso</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-image" style="background-image: url('img/r66-main.png');"></div>
+                        <div class="service-content">
+                            <h3>Entrenamiento Avanzado (R66)</h3>
+                            <p>
+                                Perfeccionamiento en la turbina Robinson R66. Operaciones complejas,
+                                vuelo nocturno y emergencias en entorno de realidad mixta.
+                            </p>
+                            <ul class="service-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Procedimientos especiales</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Emergencias complejas</li>
+                                <li><i class="bi bi-check-circle-fill"></i> CRM avanzado</li>
+                            </ul>
+                            <a href="courses.html" class="btn btn-service">Ver Curso</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-image" style="background-image: url('img/aw109-main.png');"></div>
+                        <div class="service-content">
+                            <h3>Certificación AW109</h3>
+                            <p>
+                                Curso tipo específico para Agusta AW109. Entrenamiento multimotor
+                                de alta performance con certificación EASA/FAA.
+                            </p>
+                            <ul class="service-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Robinson R44/R66</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Agusta AW109</li>
+                            </ul>
+                            <a href="courses.html" class="btn btn-service">Ver Curso</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simulators Preview Section -->
+    <section class="section simulators-preview bg-dark-deep">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i class="bi bi-controller"></i>
+                    Nuestra Flota
+                </span>
+                <h2 class="section-title">Simuladores de Última Generación</h2>
+                <p class="section-subtitle">
+                    Contamos con la flota más moderna de simuladores de helicóptero en América Latina,
+                    todos certificados y equipados con visores Varjo XR-4.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="simulator-preview-card">
+                        <div class="simulator-preview-icon">
+                            <i class="bi bi-helicopter"></i>
+                        </div>
+                        <h4>Robinson R44</h4>
+                        <p>FTD Nivel 2</p>
+                        <ul class="simulator-preview-specs">
+                            <li><i class="bi bi-check"></i> Motor Lycoming 260HP</li>
+                            <li><i class="bi bi-check"></i> 3 + Piloto</li>
+                            <li><i class="bi bi-check"></i> Varjo XR-4</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="simulator-preview-card">
+                        <div class="simulator-preview-icon">
+                            <i class="bi bi-helicopter"></i>
+                        </div>
+                        <h4>Robinson R66</h4>
+                        <p>FTD Nivel 2</p>
+                        <ul class="simulator-preview-specs">
+                            <li><i class="bi bi-check"></i> Turbina RR300</li>
+                            <li><i class="bi bi-check"></i> 3 + Piloto</li>
+                            <li><i class="bi bi-check"></i> Varjo XR-4</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="simulator-preview-card">
+                        <div class="simulator-preview-icon">
+                            <i class="bi bi-helicopter"></i>
+                        </div>
+                        <h4>Agusta AW109</h4>
+                        <p>FTD Nivel 3</p>
+                        <ul class="simulator-preview-specs">
+                            <li><i class="bi bi-check"></i> Bimotor PW207C</li>
+                            <li><i class="bi bi-check"></i> 6-7 + Pilotos</li>
+                            <li><i class="bi bi-check"></i> Varjo XR-4</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="simulator-preview-card">
+                        <div class="simulator-preview-icon">
+                            <i class="bi bi-vr-cardboard"></i>
+                        </div>
+                        <h4>Varjo XR-4</h4>
+                        <p>Headset VR</p>
+                        <ul class="simulator-preview-specs">
+                            <li><i class="bi bi-check"></i> 70 PPD</li>
+                            <li><i class="bi bi-check"></i> Eye-tracking</li>
+                            <li><i class="bi bi-check"></i> 115° FOV</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="simulators.html" class="btn btn-cta">
+                    <i class="bi bi-grid-3x3-gap"></i>
+                    Ver Todos los Simuladores
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>¿Listo para comenzar tu entrenamiento?</h2>
+            <p>Contáctanos hoy y descubre cómo podemos ayudarte a alcanzar tus objetivos como piloto de helicóptero.</p>
+            <a href="https://wa.me/541137781137" class="btn btn-white">
+                <i class="bi bi-whatsapp"></i>
+                Contactar por WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand">
+                            <a href="index.html" class="footer-logo">
+                                <img src="img/6xsimcuadradorecortado.svg" alt="6XSIM Logo"
+                                    style="width: 50px; height: 50px; margin-right: 10px;">
+                                <span>6X<span>SIM</span></span>
+                            </a>
+                            <p>
+                                Centro de entrenamiento especializado para pilotos de helicópteros
+                                con simuladores de última generación. Ubicados en Don Torcuato,
+                                Buenos Aires, Argentina.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6">
+                        <h5>Enlaces</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Inicio</a></li>
+                            <li><a href="about.html"><i class="bi bi-chevron-right"></i> Nosotros</a></li>
+                            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Servicios</a></li>
+                            <li><a href="simulators.html"><i class="bi bi-chevron-right"></i> Simuladores</a></li>
+                            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contacto</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <h5>Servicios</h5>
+                        <ul class="footer-links">
+                            <li><a href="courses.html"><i class="bi bi-chevron-right"></i> Entrenamiento Inicial</a>
+                            </li>
+                            <li><a href="courses.html"><i class="bi bi-chevron-right"></i> Entrenamiento Avanzado</a>
+                            </li>
+                            <li><a href="courses.html"><i class="bi bi-chevron-right"></i> Certificación de Tipo</a>
+                            </li>
+                            <li><a href="courses.html"><i class="bi bi-chevron-right"></i> Entrenamiento Corporativo</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <h5>Contacto</h5>
+                        <ul class="footer-links">
+                            <li>
+                                <a href="tel:+541137781137">
+                                    <i class="bi bi-telephone-fill"></i>
+                                    +54 11 3778-1137
+                                </a>
+                            </li>
+                            <li>
+                                <a href="mailto:info@6xsim.com">
+                                    <i class="bi bi-envelope-fill"></i>
+                                    info@6xsim.com
+                                </a>
+                            </li>
+                            <li>
+                                <span>
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                    Castelar 3199, B1611 Don Torcuato, Buenos Aires, Argentina
+                                </span>
+                            </li>
+                        </ul>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 6XSIM. Todos los derechos reservados.</p>
+                <p>
+                    <a href="#" class="footer-link">Política de Privacidad</a>
+                    <span class="mx-2">|</span>
+                    <a href="#" class="footer-link">Términos y Condiciones</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f39c12;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e67e22;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Helicopter body -->
+  <ellipse cx="50" cy="55" rx="25" ry="12" fill="url(#grad1)"/>
+  <!-- Cockpit -->
+  <ellipse cx="65" cy="52" rx="10" ry="8" fill="#0a1628"/>
+  <ellipse cx="68" cy="50" rx="6" ry="5" fill="#3498db" opacity="0.7"/>
+  <!-- Tail boom -->
+  <rect x="20" y="52" width="30" height="6" fill="url(#grad1)"/>
+  <!-- Tail fin -->
+  <polygon points="20,52 10,45 10,59 20,58" fill="url(#grad1)"/>
+  <!-- Main rotor mast -->
+  <rect x="47" y="40" width="6" height="15" fill="#2c3e50"/>
+  <!-- Main rotor blades -->
+  <ellipse cx="50" cy="40" rx="35" ry="4" fill="#2c3e50" opacity="0.8"/>
+  <rect x="15" y="38" width="70" height="4" fill="#2c3e50" rx="2"/>
+  <!-- Tail rotor -->
+  <ellipse cx="8" cy="55" rx="3" ry="6" fill="#2c3e50" opacity="0.8"/>
+  <!-- Landing skids -->
+  <path d="M35 62 L35 70 L65 70 L65 62" stroke="#2c3e50" stroke-width="3" fill="none"/>
+  <rect x="32" y="70" width="8" height="3" fill="#2c3e50"/>
+  <rect x="60" y="70" width="8" height="3" fill="#2c3e50"/>
+</svg>
